@@ -1,5 +1,5 @@
 ---
-title: WQF7009 XAI for Heart Disease
+title: XAI for Heart Disease
 emoji: 🚀
 colorFrom: purple
 colorTo: green
