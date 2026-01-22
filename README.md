@@ -15,6 +15,51 @@ short_description: 'Explainable AI in Healthcare: Heart Disease Prediction'
 
 An explainable AI (XAI) project for heart disease prediction using XGBoost, SHAP, and counterfactual explanations with DiCE. This project demonstrates how different XAI methods can be tailored to various stakeholder needs in healthcare.
 
+## Getting Started
+
+### Prerequisites
+
+- Python 3.12 or higher
+- [uv](https://github.com/astral-sh/uv) package manager (recommended) or pip
+
+### Setup
+
+Install the dev dependencies:
+
+```bash
+uv sync --dev
+```
+
+### Development
+
+Use jupyter lab/notebook for development:
+
+```bash
+# Do this
+.venv/Scripts/activate  # On Windows
+source .venv/bin/activate  # On macOS/Linux
+jupyter lab # jupyter notebook
+
+# Or this
+uv run jupyter lab  # uv run jupyter notebook
+```
+
+Or use any IDE/text editor :)
+
+### Running the Application Locally
+
+Launch the interactive Gradio web application:
+
+```bash
+uv run python app.py
+```
+
+The application will start a local web server (typically at `http://127.0.0.1:7860`). Open the URL in your browser to access the interactive interface.
+
+### Deploying to Hugging Face Spaces
+
+The app is also deployed on HF Spaces. Check it out here: `https://huggingface.co/spaces/jherng/wqf7009-heart-disease`
+
 ## Project Overview
 
 This project is part of the **WQF7009 Explainable Artificial Intelligence** course alternative assessment. It focuses on building a transparent and interpretable machine learning system for heart disease prediction that provides explanations tailored to different stakeholders:
@@ -60,51 +105,6 @@ The `notebooks/solution.ipynb` contains:
   - Interpretation of positive and negative cases
 
 You can find the rest of Task 1 and Task 4 deliverables in the `docs/` folder.
-
-## Getting Started
-
-### Prerequisites
-
-- Python 3.12 or higher
-- [uv](https://github.com/astral-sh/uv) package manager (recommended) or pip
-
-### Setup
-
-Install the dev dependencies:
-
-```bash
-uv sync --dev
-```
-
-### Development
-
-Use jupyter lab/notebook for development:
-
-```bash
-# Do this
-.venv/Scripts/activate  # On Windows
-source .venv/bin/activate  # On macOS/Linux
-jupyter lab # jupyter notebook
-
-# Or this
-uv run jupyter lab  # uv run jupyter notebook
-```
-
-Or use any IDE/text editor :)
-
-### Running the Application Locally
-
-Launch the interactive Gradio web application:
-
-```bash
-uv run python app.py
-```
-
-The application will start a local web server (typically at `http://127.0.0.1:7860`). Open the URL in your browser to access the interactive interface.
-
-### Deploying to Hugging Face Spaces
-
-The app is also deployed on HF Spaces. Check it out here: `https://huggingface.co/spaces/jherng/wqf7009-heart-disease`
 
 ## References
 
