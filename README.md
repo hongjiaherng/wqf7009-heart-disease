@@ -75,9 +75,7 @@ This project is part of the **WQF7009 Explainable Artificial Intelligence** cour
 wqf7009-heart-disease/
 ├── data/
 │   └── heart_disease_uci.csv          # Heart disease dataset from Kaggle
-├── docs/
-│   ├── outputs/*                        # Generated visualizations
-│   └── wqf7009_prelim_presentation.pdf  # Slide Deck
+├── docs/                              # Submission documents/outputs
 ├── models/
 │   ├── best_model.joblib              # Trained XGBoost model pipeline
 │   └── app_assets.joblib              # Preprocessed data and metadata
